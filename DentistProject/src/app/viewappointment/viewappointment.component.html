@@ -1,0 +1,23 @@
+<h1 align="center" style="font-family: sans-serif;margin-top: 70px;font-size: 30px;color: rgb(140, 171, 197);">Appointment Details</h1>
+<table class="table table-hover  table-striped">
+  <thead >
+    <tr >
+      <th scope="col" class="p1">Appointment Id</th>
+      <th scope="col" class="p1">Age</th>
+     <th scope="col" class="p1">Email Id</th>
+      <th scope="col"class="p1">Treatment</th>
+      <th scope="col"class="p1">Problems</th>
+     
+    </tr>
+  </thead>
+  <tbody>
+   <tr *ngFor="let r of aparr">
+<td scope="col">{{r.apid}}</td>
+      <td scope="col">{{r.age}}</td>
+      <td scope="col">{{r.emailid}}</td>
+     <td scope="col">{{r.treatname}}</td>
+     <td scope="col">{{r.problems}}</td>
+    
+   </tr>
+  </tbody>
+</table>
